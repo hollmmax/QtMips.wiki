@@ -30,6 +30,6 @@ I also applied a significant amount of renaming, especially when the current nam
 
 Most of the changes are finished, now I will finish the LCD display, check and debug the code to pass all tests (and maybe add a few more for new classes). Also, some endianness issues need to be finished.
 
-Once this package of changes is finished and reviewed, it will be merged into Qt edition and we will move onto Qt incompatible changes.
+Once this package of changes is finished and reviewed, it will be merged into Qt edition and we will move onto MIPS incompatible changes.
 
 Currently, my text editor measures 88h of work in code. This does not include studies of specification, Qt documentation, SO visits, and meetings.
