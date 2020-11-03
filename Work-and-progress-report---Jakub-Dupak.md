@@ -33,3 +33,4 @@ Most of the changes are finished, now I will finish the LCD display, check and d
 Once this package of changes is finished and reviewed, it will be merged into Qt edition and we will move onto MIPS incompatible changes.
 
 Currently, my text editor measures 88h of work in code. This does not include studies of specification, Qt documentation, SO visits, and meetings.
+Also, in Advanced Computer Achitectures (PAP) I have decided to implement HW to make simple CPU in Verilog in RISC-V to deepen my understanding.
